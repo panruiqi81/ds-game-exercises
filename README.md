@@ -38,4 +38,10 @@ cd ..\course-ready
 | 07 | [stack.c](solutions/stack.c) | 循环保存前两项，额外空间 O(1) | O(n) |
 | 08 | [sort.c](solutions/sort.c) | 从右向左原地执行 Fisher–Yates 洗牌 | O(n) |
 
-本地验证使用 Linux 和 GCC。独立测试与课程自带的测试分开，Windows 环境自检和游戏联调尚未验证。
+## 课程模板验证记录
+
+在 Linux 和 GCC 下合并 Windows 学生版模板后，运行 `python3 run.py --test`，01～08 题全部通过，退出码为 0。
+
+使用 `python3 run.py --no-browser` 启动本地服务，验证了首页、开场视频分段读取和全部 8 个练习接口。封面从第 0 项左移到第 3 项，背包可合并及消耗物品，镜像判断与队列回绕正常，两道楼梯题分别返回 233 和 165580141，洗牌返回 5 次交换记录。
+
+以上验证未覆盖 Windows 批处理、内置编译器及浏览器画面和交互。
