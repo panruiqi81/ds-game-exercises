@@ -1,0 +1,10 @@
+game/classroom.html
+.DS_Store
+**/.DS_Store
+.build/
+.game-session
+.editor-backups/
+__pycache__/
+
+/runtime/gcc/
+/game/student-opening.mp4

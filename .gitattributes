@@ -1,0 +1,16 @@
+# 游戏分卷按原始字节拼接并校验，Windows 检出时也不能转换换行。
+game/classroom.part* binary
+game/practicum.js text eol=lf
+game/lot_draw.js text eol=lf
+game/inn_dream.js text eol=lf
+game/student-opening.mp4 binary
+game/editor.js text eol=lf
+game/editor.css text eol=lf
+# 保留随包工具链和 Windows 启动脚本的原始字节。
+runtime/gcc/** -text
+runtime/python/** -text
+*.bat -text
+先读我.txt -text whitespace=cr-at-eol
+
+runtime/gcc.zip.* binary
+game/student-opening.mp4.* binary

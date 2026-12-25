@@ -1,0 +1,17 @@
+﻿Windows x64 学生包第三方组件
+
+Python 3.14.11 嵌入版，许可见 python/LICENSE.txt。
+w64devkit 2.12.1 的 64 位 C 编译组件，包含 GCC 16.2.0、GNU Binutils 和 MinGW-w64。
+保留所选组件的原始文件，省去其他语言、编辑器和辅助工具。相关许可见 licenses 和 gcc/COPYING.MinGW-w64-runtime.txt。
+源代码与构建文件见同一发布位置的 w64devkit-2.12.1-source.zip。使用本包无需解压源码。
+以下是上游获取地址与 SHA-256 校验值。
+
+https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip
+52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964
+
+https://github.com/skeeto/w64devkit/releases/download/v2.12.1/w64devkit-x64-2.12.1.7z.exe
+4b83a2d99084cd47a63d7845cfcf6cb21423a2b941ef59f7b17d152d82e3333a
+
+https://github.com/skeeto/w64devkit/releases/download/v2.12.1/source.tar
+6ac566a3322bb38fa738fbc7b49b383bb4f8527af70ce1f2fc7c71ff86951ff1
+

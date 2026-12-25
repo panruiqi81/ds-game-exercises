@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>天之痕 · Windows 学生版开场动画预览</title>
+<link rel="stylesheet" href="game/editor.css">
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#000;color:#c5c0b5}
+body{min-height:100vh;display:grid;place-items:center;font:14px/1.8 "Microsoft YaHei","微软雅黑","PingFang SC",sans-serif;text-align:center}
+#stage{padding:32px;outline:none}
+.preview-replay{min-height:44px;padding:10px 24px;border:1px solid #5f5c55;background:transparent;color:#e7e3da;font:inherit;cursor:pointer}
+.preview-replay:hover{background:#171612}.preview-replay:focus-visible{outline:2px solid #e7e3da;outline-offset:4px}
+</style>
+<body>
+<section id="opening-tribute" role="dialog" aria-modal="true" aria-labelledby="ot-title" aria-describedby="ot-thanks">
+ <div class="ot-copy"><p class="ot-label">特别鸣谢</p><h1 id="ot-title">《轩辕剑叁外传：天之痕》<span>创作团队</span></h1><p class="ot-thanks" id="ot-thanks"><span>感谢你们将家国山河与人间深情，</span><span>写成我们心中不曾散去的侠义与浪漫。</span></p></div>
+ <button type="button" aria-label="跳过开场致谢">点击或按任意键继续</button>
+</section>
+<main id="stage" tabindex="-1"><button class="preview-replay" type="button" onclick="location.reload()">重新播放</button></main>
+<script>window.courseOpeningMovie="game/student-opening.mp4";</script>
+<script src="game/opening.js"></script>
+<script>(async()=>{await window.openingTribute.playMovie();await window.openingTribute.reveal()})();</script>
+</body>
+</html>
